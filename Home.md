@@ -46,7 +46,7 @@ original methods:
 
 ### draw()
 
-`draw()` method transfer data to MAX7219. So, you must call `draw()` if you want to show anything in Dot Matrix.
+`draw()` method transfer data to MAX7219. In other words, you should call `draw()` if you want to show anything in Dot Matrix. The reason why I separated the functions in this way is to shorten the transfer time. This library transfers the lighting state of each dot only when `draw()` is called. Until then, lighting state changed by "Draw method" is stored in the buffer.
 
 ### getPoint()
 
