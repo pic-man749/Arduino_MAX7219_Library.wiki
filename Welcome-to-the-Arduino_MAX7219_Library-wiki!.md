@@ -48,7 +48,7 @@ original methods:
 
 ## getPoint()
 
-`getPoint()` method gets LED status of `(x, y)`. Return type is `bool`. If return value is `true` the LED is ON, Otherwise OFF. The status of LED is NOT necessarily correct before call `draw()` because this method just get the LED state buffer value.
+`getPoint()` method gets LED status of `(x, y)`. Return type is `bool`. If return value is `true` the LED is ON, Otherwise OFF. The status of LED is NOT necessarily correct before call `draw()` because this method just get the LED state buffer value. Unfortunately, since you cannot transfer data from the MAX7219, there is no way to know the actual lighting status of each LEDs
 
 ## setBrightness()
 
