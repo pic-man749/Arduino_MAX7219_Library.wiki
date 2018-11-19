@@ -25,27 +25,36 @@ You can use these methods on this library. You can use "Draw methods" and "Coord
 
 * allOn()
 * allOff()
-* setDrawMode(bool)
+* begin()
 * draw()
-* toggle(x, y)
 * getPoint(x, y)
 * setBrightness({0x00-0x0f})
+* setDrawMode(bool)
+* toggle(x, y)
 
 ## Description of how to use the original methods
 
 original methods:
 
-* allOn()
-* allOff()
-* setDrawMode(bool)
-* draw()
-* toggle(x, y)
-* getPoint(x, y)
-* setBrightness({0x00-0x0f})
-
 ### allOn(), allOff()
 
 `allOn()` and `allOff()` methods works literally.
+
+### begin()
+
+`begin()` is important method. You **MUST** call this method in setup().
+
+### draw()
+
+`draw()` method transfer data to MAX7219. So, you must call `draw()` if you want to show anything in Dot Matrix.
+
+### getPoint()
+
+`getPoint()` method gets LED status of `(x, y)`. Return type is `bool`. The status of LED is NOT necessarily correct before call `draw()`.
+
+### setBrightness()
+
+`setBrightness()` method set the brightness of LEDs. Initial vlaue = 0x04. If you set low value, the LED brightness will not be stable.
 
 ### setDrawMode()
 
@@ -64,18 +73,6 @@ dotMatrix.draw();
 
 ```
 
-### draw()
-
-`draw()` method transfer data to MAX7219. So, you must call `draw()` if you want to show anything in Dot Matrix.
-
 ### toggle()
 
 `toggle()` method change the LED status of `(x, y)`. If `(x, y)` LED is on, it will be turn off.
-
-### getPoint()
-
-`getPoint()` method gets LED status of `(x, y)`. Return type is `bool`. The status of LED is NOT necessarily correct before call `draw()`.
-
-### setBrightness()
-
-`setBrightness()` method set the brightness of LEDs. Initial vlaue = 0x04. If you set low value, the LED brightness will not be stable.
