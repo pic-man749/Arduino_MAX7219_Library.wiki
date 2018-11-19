@@ -1,5 +1,36 @@
 # Welcome to the Arduino_MAX7219_Library wiki!
 
+## Support method
+
+You can use these methods on this library. You can use "Draw methods" and "Coordinate manipulation methods" just like [Processing ](https://processing.org/) code.
+
+### Draw methods
+
+* point(x, y)
+* line(x1, y1, x2, y2)
+* triangle(x1, y1, x2, y2, x3, y3)
+* rect(x, y, w, h)
+* quad(x1, y1, x2, y2, x3, y3, x4, y4)
+* ellipse(x, y, w, h)
+* fill()
+    * only support LED status "ON" or "OFF"
+* noFill()
+
+### Coordinate manipulation methods
+
+* translate(x, y)
+* resetMatrix()
+
+### Original methods
+
+* allOn()
+* allOff()
+* setDrawMode(bool)
+* draw()
+* toggle(x, y)
+* getPoint(x, y)
+* setBrightness({0x00-0x0f})
+
 ## Description of how to use the original methods
 
 original methods:
@@ -30,7 +61,6 @@ dotMatrix.setDrawMode(false);
 dotMatrix.point(0, 0);
 dotMatrix.draw();
 // -> point (0, 0) LED will turn OFF
-
 
 ```
 
