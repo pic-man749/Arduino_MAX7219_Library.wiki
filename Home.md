@@ -1,4 +1,4 @@
-#Welcome to the Arduino_MAX7219_Library wiki!
+# Welcome to the Arduino_MAX7219_Library wiki!
 
 ## Description of how to use the original methods
 
