@@ -1,10 +1,8 @@
-# Welcome to the Arduino_MAX7219_Library wiki!
-
-## Support method
+# Support method
 
 You can use these methods on this library. You can use "Draw methods" and "Coordinate manipulation methods" just like [Processing ](https://processing.org/) code.
 
-### Draw methods
+## Draw methods
 
 * point(x, y)
 * line(x1, y1, x2, y2)
@@ -16,12 +14,12 @@ You can use these methods on this library. You can use "Draw methods" and "Coord
     * only support LED status "ON" or "OFF"
 * noFill()
 
-### Coordinate manipulation methods
+## Coordinate manipulation methods
 
 * translate(x, y)
 * resetMatrix()
 
-### Original methods
+## Original methods
 
 * allOn()
 * allOff()
@@ -32,31 +30,31 @@ You can use these methods on this library. You can use "Draw methods" and "Coord
 * setDrawMode(bool)
 * toggle(x, y)
 
-## Description of how to use the original methods
+# Description of how to use the original methods
 
 original methods:
 
-### allOn(), allOff()
+## allOn(), allOff()
 
 `allOn()` and `allOff()` methods works literally.
 
-### begin()
+## begin()
 
 `begin()` is important method. You **MUST** call this method in setup().
 
-### draw()
+## draw()
 
 `draw()` method transfer data to MAX7219. In other words, you should call `draw()` if you want to show anything in Dot Matrix. The reason why I separated the functions in this way is to shorten the transfer time. This library transfers the lighting state of each dot only when `draw()` is called. Until then, lighting state changed by "Draw method" is stored in the buffer.
 
-### getPoint()
+## getPoint()
 
 `getPoint()` method gets LED status of `(x, y)`. Return type is `bool`. The status of LED is NOT necessarily correct before call `draw()`.
 
-### setBrightness()
+## setBrightness()
 
 `setBrightness()` method set the brightness of LEDs. Initial vlaue = 0x04. If you set low value, the LED brightness will not be stable.
 
-### setDrawMode()
+## setDrawMode()
 
 `setDrawMode()` specifies the lighting state of the LED when "Draw methods" are called. Default status of `setDrawMode()` is `true`. `setDrawMode()` needs to be called before calling "Draw methods". For example:
 
@@ -73,6 +71,6 @@ dotMatrix.draw();
 
 ```
 
-### toggle()
+## toggle()
 
 `toggle()` method change the LED status of `(x, y)`. If `(x, y)` LED is on, it will be turn off.
