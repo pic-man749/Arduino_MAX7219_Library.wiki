@@ -28,6 +28,7 @@ You can use these methods on this library. You can use "Draw methods" and "Coord
 * getPoint(x, y)
 * setBrightness({0x00-0x0f})
 * setDrawMode(bool)
+* setDirection({DM_DIRECTION_0, DM_DIRECTION_90, DM_DIRECTION_180, DM_DIRECTION_270})
 * toggle(x, y)
 
 # Description of how to use the original methods
@@ -70,6 +71,18 @@ dotMatrix.draw();
 // -> point (0, 0) LED will turn OFF
 
 ```
+
+## setDirection()
+
+`setDirection()` method rotate DotMatrix.The argument of this method is:
+
+```
+DM_DIRECTION_0   -> 0   degree(default)
+DM_DIRECTION_90  -> 90  degree
+DM_DIRECTION_180 -> 180 degree
+DM_DIRECTION_270 -> 270 degree
+```
+The direction of rotation is clockwise.
 
 ## toggle()
 
