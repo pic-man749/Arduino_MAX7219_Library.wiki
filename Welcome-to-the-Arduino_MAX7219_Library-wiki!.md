@@ -1,6 +1,6 @@
 # Support method
 
-You can use these methods on this library. You can use "Draw methods" and "Coordinate manipulation methods" just like [Processing ](https://processing.org/) code.
+You can use these methods on this library. You can use "Draw methods" just like [Processing ](https://processing.org/) code.
 
 ## Draw methods
 
@@ -14,10 +14,6 @@ You can use these methods on this library. You can use "Draw methods" and "Coord
     * only support LED status "ON" or "OFF"
 * noFill()
 
-## Coordinate manipulation methods
-
-* translate(x, y)
-* resetMatrix()
 
 ## Original methods
 
