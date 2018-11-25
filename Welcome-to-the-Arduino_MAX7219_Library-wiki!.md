@@ -61,12 +61,12 @@ original methods:
 `setDrawMode()` specifies the lighting state of the LED when "Draw methods" are called. Default status of `setDrawMode()` is `true`. `setDrawMode()` needs to be called before calling "Draw methods". For example:
 
 ``` C++
-dotMatrix.setDrawMode(true);
+dotMatrix.setDrawMode(DM_ON);
 dotMatrix.point(0, 0);
 dotMatrix.draw();
 // -> point (0, 0) LED will turn ON
 
-dotMatrix.setDrawMode(false);
+dotMatrix.setDrawMode(DM_OFF);
 dotMatrix.point(0, 0);
 dotMatrix.draw();
 // -> point (0, 0) LED will turn OFF
