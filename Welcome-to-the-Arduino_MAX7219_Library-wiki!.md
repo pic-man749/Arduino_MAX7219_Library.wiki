@@ -21,6 +21,7 @@ You can use these methods on this library. You can use "Draw methods" just like 
 * allOff()
 * begin()
 * draw()
+* getMemoryUsage()
 * getPoint(x, y)
 * setBrightness({0x00-0x0f})
 * setDrawMode(bool)
@@ -42,6 +43,10 @@ original methods:
 ## draw()
 
 `draw()` method transfer data to MAX7219. In other words, you should call `draw()` if you want to show anything in Dot Matrix. The reason why I separated the functions in this way is to shorten the transfer time. This library transfers the lighting state of each dot only when `draw()` is called. Until then, lighting state changed by "Draw method" is stored in the buffer.
+
+## getMemoryUsage()
+
+`draw()` method return memoryusage size[byte]. Return type is `uint32_t`.
 
 ## getPoint()
 
