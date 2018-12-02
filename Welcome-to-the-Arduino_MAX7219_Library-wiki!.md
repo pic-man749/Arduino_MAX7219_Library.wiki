@@ -46,7 +46,7 @@ original methods:
 
 ## getMemoryUsage()
 
-`draw()` method return memoryusage size[byte]. Return type is `uint32_t`.
+`getMemoryUsage()` method return memoryusage size[byte]. Return type is `uint32_t`.
 
 ## getPoint()
 
