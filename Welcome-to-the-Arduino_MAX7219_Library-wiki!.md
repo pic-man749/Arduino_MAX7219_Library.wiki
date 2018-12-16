@@ -32,22 +32,25 @@ You can use these methods on this library. You can use "Draw methods" just like 
 
 To use these methods, you must include:`#include<MAX7219_DotMatrix_charSet.h>`
 
-*  printCharDirect(x, y, idx);
-*  printCharDirect(idx);
-*  setMargine({DM_MARGINE_LEFT, DM_MARGINE_TOP, DM_MARGINE_BOTTOM, DM_MARGINE_RIGHT}, value);
-*  printChar(char, x, y);
-*  printChar(char);
-*  printStr(string, x, y);
-*  printStr(string);
-*  setScrollStr(string, v, x, y);
-*  setScrollStr(string, v);
-*  setScrollStr(string);
-*  setScrollSpeed(v);
-*  addScrollStr(string);
-*  scrollStop();
-*  setCharDrawMode(bool);
-*  setBlink(bool);
-*  setBlinkInterval(interval);
+* printCharDirect(x, y, idx)
+* printCharDirect(idx)
+* setMargine({DM_MARGINE_LEFT, DM_MARGINE_TOP, DM_MARGINE_BOTTOM, DM_MARGINE_RIGHT}, value)
+* printChar(char, x, y)
+* printChar(char)
+* printStr(string, x, y)
+* printStr(string)
+* setCursor(x, y)
+* getCursorX()
+* getCursorY()
+* setScrollStr(string, v, x, y)
+* setScrollStr(string, v)
+* setScrollStr(string)
+* setScrollSpeed(v)
+* addScrollStr(string)
+* scrollStop()
+* setCharDrawMode(bool)
+* setBlink(bool)
+* setBlinkInterval(interval)
 
 
 # Description of how to use the original methods
