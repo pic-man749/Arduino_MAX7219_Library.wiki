@@ -34,18 +34,17 @@ To use these methods, you must include:`#include<MAX7219_DotMatrix_charSet.h>`
 
 *  printCharDirect(x, y, idx);
 *  printCharDirect(idx);
-*  setMargine(side, value);
-*  printChar(x, y, char);
+*  setMargine({DM_MARGINE_LEFT, DM_MARGINE_TOP, DM_MARGINE_BOTTOM, DM_MARGINE_RIGHT}, value);
+*  printChar(char, x, y);
 *  printChar(char);
-*  setCursor(x, y);
-*  printStr(x, y, string);
+*  printStr(string, x, y);
 *  printStr(string);
-*  scrollStop();
-*  setScrollStr(string);
 *  setScrollStr(string, v, x, y);
 *  setScrollStr(string, v);
+*  setScrollStr(string);
 *  setScrollSpeed(v);
 *  addScrollStr(string);
+*  scrollStop();
 *  setCharDrawMode(bool);
 *  setBlink(bool);
 *  setBlinkInterval(interval);
