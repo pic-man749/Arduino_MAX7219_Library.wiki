@@ -28,6 +28,29 @@ You can use these methods on this library. You can use "Draw methods" just like 
 * setDirection({DM_DIRECTION_0, DM_DIRECTION_90, DM_DIRECTION_180, DM_DIRECTION_270})
 * toggle(x, y)
 
+## charSet methods
+
+To use these methods, you must include:`#include<MAX7219_DotMatrix_charSet.h>`
+
+*  printCharDirect(x, y, idx);
+*  printCharDirect(idx);
+*  setMargine(side, value);
+*  printChar(x, y, char);
+*  printChar(char);
+*  setCursor(x, y);
+*  printStr(x, y, string);
+*  printStr(string);
+*  scrollStop();
+*  setScrollStr(string);
+*  setScrollStr(string, v, x, y);
+*  setScrollStr(string, v);
+*  setScrollSpeed(v);
+*  addScrollStr(string);
+*  setCharDrawMode(bool);
+*  setBlink(bool);
+*  setBlinkInterval(interval);
+
+
 # Description of how to use the original methods
 
 original methods:
